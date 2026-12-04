@@ -30,3 +30,10 @@ cold_e_annotation_checkpoint.jsonl
 venv/
 env/
 __pycache__/
+#annotate.ipynb run files (validation inputs, outputs, checkpoints, lock)
+validation_set_*.xlsx
+*_val_annotated.xlsx
+*_val_annotated.json
+*_val_checkpoint.jsonl
+*_val_errors.xlsx
+annotation_run.lock
