@@ -38,3 +38,4 @@ validation_set_*.xlsx
 *_val_errors.xlsx
 annotation_run.lock
 *_error_review.xlsx
+runs/
